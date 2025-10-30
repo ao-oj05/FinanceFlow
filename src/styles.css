@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #FBF8F3;
+  --card-bg-color: #FFFFFF;
+  --primary-text-color: #3D3D3D;
+  --secondary-text-color: #6c757d;
+  --button-bg-color: #5C5C50;
+  --button-hover-bg-color: #4a4a40;
+  --button-text-color: #FFFFFF;
+  --border-color: #E0E0E0;
+  --font-family: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--primary-text-color);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--button-bg-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--button-bg-color);
+  color: var(--button-text-color);
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--button-hover-bg-color);
+}
+/* You can add global styles to this file, and also import other style files */

@@ -1,0 +1,6 @@
+/* Usando los mismos estilos que el login para consistencia */
+@import url('../login/login.component.css');
+
+.auth-header .logo-icon {
+  margin-bottom: 20px;
+}
